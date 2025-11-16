@@ -108,7 +108,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $direction = $_POST['direction'] ?? '';
     $originalWord = $word;
 
-    // Validation des données
+    // Validation des données 
     if (empty($word)) {
         $error = "Erreur : Vous devez saisir un mot à traduire.";
     } elseif (empty($direction)) {
@@ -132,5 +132,4 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-// Inclure le template PHTML
 include 'template.phtml';
